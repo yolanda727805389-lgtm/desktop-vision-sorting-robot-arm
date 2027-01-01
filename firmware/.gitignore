@@ -1,0 +1,12 @@
+﻿obj/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.log
+.vscode/
+.mrs/
